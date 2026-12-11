@@ -24,6 +24,30 @@
           "value": "这是在比较子群与它和正规子群之积这两者的公共横截概率时，用到所添加子群正规性的关键之处：它使我们能够比较子群与该乘积子群的双陪集大小（以所含左陪集个数计），而这正是乘积公式的输入。\n\n良定义性由子群包含于乘积子群立即可得。对满射性，把乘积子群的双陪集中的元素写成代表元左右两侧各乘以乘积子群中一个元素的形式，利用正规子群在代表元的共轭下不变，将属于正规子群的部分挪过代表元，从而该元素落在子群双陪集中某个元素所在的乘积子群左陪集里。左陪集个数之间的不等式由陪集计数得出。"
         }
       },
+      "review": {
+        "boundary_cases": "Equality e.g. when $N\\le H$. $g=1$ allowed.",
+        "correspondence": {
+          "conclusion": "Every left coset $yL$ contained in $LgL$ equals $xL$ for some $x\\in HgH$ (surjectivity of $xH\\mapsto xL$), and hence $t_H(HgH)\\ge t_L(LgL)$.",
+          "correspondence": "For d = HgH and L = H ⊔ N, the left L-cosets in LgL are the cosets yL with y ∈ LgL. The statement `∀ y ∈ LgL, ∃ x ∈ HgH, x⁻¹ * y ∈ L` says yL = xL for some coset xH ⊆ d, which is exactly surjectivity of xH ↦ xL; this map is well-defined automatically because H ≤ L. The consequence `ctpT (H ⊔ N) g ≤ ctpT H g` is t_L(φ(d)) ≤ t_H(d), with t = |double coset|/|subgroup| as in the source. The assumptions match the source (G finite, N normal).",
+          "definitions": "$L=HN$; for $d=HgH\\in\\mathcal D_H$, $\\phi(d)=LgL$; $t_H(d)=|d|/|H|$ is the number of left cosets of $H$ in $d$, similarly $t_L$.",
+          "hypotheses": "$G$ finite, $H\\le G$, $N\\trianglelefteq G$ (normality is used in the proof).",
+          "reviewer": "site-review-jqt4jks-3RKpKYNoW6eY_4ddVgD0IQH73QR2T4R0e_I",
+          "scope": "Original curated target direct-3e4566bf8a95aa491c4cdb07 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "Let $G$ be a finite group, $H\\le G$, $N\\trianglelefteq G$, $L=HN$ and $g\\in G$. For the double coset $d=HgH$, the map $xH\\mapsto xL$ from the left cosets of $H$ contained in $HgH$ to the left cosets of $L$ contained in $LgL$ is well defined and surjective: every left coset $yL\\subseteq LgL$ equals $xL$ for some $x\\in HgH$. Consequently $t_H(HgH)\\ge t_L(LgL)$, where $t_H(d)=|d|/|H|$ is the number of left cosets of $H$ in $d$ and similarly for $L$."
+        },
+        "dependencies": "Elementary coset algebra; $H\\le L$ and $g^{-1}Ng=N$.",
+        "domains": "$G$ finite group, $H\\le G$, $N\\trianglelefteq G$, $g\\in G$.",
+        "evidence": {
+          "audit_sha256": "93435a8995776ca72642ea1a91058b9f0c4cfd4f12dba03cc03f18c464ed68d1",
+          "owner_pull_request": 1,
+          "proposal_sha256": "18b6d5e5b43bce53d548d45c1a2ad7a0163946d7747a2331c1d0bc0e2fe01c63"
+        },
+        "nonvacuity": "Any finite group, e.g. $G=S_3$, $H=\\langle(12)\\rangle$, $N=A_3$, $g=(13)$: $t_H=2\\ge t_{S_3}=1$.",
+        "preparer": "site-publication-d32b7638928c664209adb22a22adaa9f671e3b24",
+        "reviewer": "site-review-jqt4jks-3RKpKYNoW6eY_4ddVgD0IQH73QR2T4R0e_I",
+        "source_sha256": "f8e75364c0c268104f083af676830fdf9481a8c21102bb89976fe410bbc0deac",
+        "target_digest": "ae9614f1715ef88d079b3a3a8496e6082a7517bc6829714b5498554542549cb2"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "d32b7638928c664209adb22a22adaa9f671e3b24",
         "sha256": "f8e75364c0c268104f083af676830fdf9481a8c21102bb89976fe410bbc0deac"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ae9614f1715ef88d079b3a3a8496e6082a7517bc6829714b5498554542549cb2"
     }
   }
