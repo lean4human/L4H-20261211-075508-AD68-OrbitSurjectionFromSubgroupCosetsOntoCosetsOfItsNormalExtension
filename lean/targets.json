@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-075508-AD68-OrbitSurjectionFromSubgroupCosetsOntoCosetsOfItsNormalExtension",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a finite group, $H\\le G$, $N\\trianglelefteq G$, $L=HN$ and $g\\in G$. For the double coset $d=HgH$, the map $xH\\mapsto xL$ from the left cosets of $H$ contained in $HgH$ to the left cosets of $L$ contained in $LgL$ is well defined and surjective: every left coset $yL\\subseteq LgL$ equals $xL$ for some $x\\in HgH$. Consequently $t_H(HgH)\\ge t_L(LgL)$, where $t_H(d)=|d|/|H|$ is the number of left cosets of $H$ in $d$ and similarly for $L$.",
+          "title": "Orbit surjection from subgroup cosets onto cosets of its normal extension",
+          "value": "It is the point where the normality of the added subgroup enters the comparison between the common transversal probability of the subgroup and that of its product with the normal subgroup: it lets one compare the double-coset sizes, counted in left cosets, of the subgroup and of that product, which are the inputs to the product formula.\n\nWell-definedness is immediate because the subgroup is contained in the product subgroup. For surjectivity, write an element of the double coset of the product subgroup as the representative multiplied on the left and on the right by elements of the product subgroup, and use the invariance of the normal subgroup under conjugation by the representative to move the parts lying in the normal subgroup across the representative, so that the element lies in the left coset of the product subgroup containing some element of the double coset of the subgroup. The inequality between the numbers of left cosets follows by counting cosets."
+        },
+        "zh": {
+          "statement": "设 $G$ 为有限群，$H\\le G$，$N\\trianglelefteq G$，$L=HN$，$g\\in G$。对双陪集 $d=HgH$，从包含于 $HgH$ 的 $H$ 的左陪集到包含于 $LgL$ 的 $L$ 的左陪集的映射 $xH\\mapsto xL$ 是良定义的满射：每个包含于 $LgL$ 的左陪集 $yL$ 都等于某个 $x\\in HgH$ 对应的 $xL$。因此 $t_H(HgH)\\ge t_L(LgL)$，其中 $t_H(d)=|d|/|H|$ 是 $d$ 中 $H$ 的左陪集个数，$L$ 同理。",
+          "title": "从子群陪集到其正规扩张陪集的轨道满射",
+          "value": "这是在比较子群与它和正规子群之积这两者的公共横截概率时，用到所添加子群正规性的关键之处：它使我们能够比较子群与该乘积子群的双陪集大小（以所含左陪集个数计），而这正是乘积公式的输入。\n\n良定义性由子群包含于乘积子群立即可得。对满射性，把乘积子群的双陪集中的元素写成代表元左右两侧各乘以乘积子群中一个元素的形式，利用正规子群在代表元的共轭下不变，将属于正规子群的部分挪过代表元，从而该元素落在子群双陪集中某个元素所在的乘积子群左陪集里。左陪集个数之间的不等式由陪集计数得出。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 103–105",
+        "path": "README.md",
+        "prior_credit": "Proved by Haobo Ma and Wenlin Zhang; the paper does not attribute it to earlier work.",
+        "revision": "d32b7638928c664209adb22a22adaa9f671e3b24",
+        "sha256": "f8e75364c0c268104f083af676830fdf9481a8c21102bb89976fe410bbc0deac"
+      },
+      "state": "preparing",
+      "target_digest": "ae9614f1715ef88d079b3a3a8496e6082a7517bc6829714b5498554542549cb2"
+    }
+  }
 }
